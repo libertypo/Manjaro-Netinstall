@@ -1,8 +1,9 @@
 # Unofficial Manjaro Netinstall
 
 This repository hosts an unofficial community build of Manjaro created in
-response to feedback about the large installation image size. It uses the
-Calamares network installation module to download packages during setup.
+response to feedback about the large installation image size. Based on
+Manjaro's stable branch, it uses the Calamares network installation module
+to download packages during setup.
 
 > **Disclaimer:** This is an independent community project and is not
 > affiliated with, endorsed by, or supported by the official Manjaro team.
