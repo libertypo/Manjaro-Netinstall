@@ -33,4 +33,5 @@ Download an installation image from the
 ## Feedback and issues
 
 To report a bug or share how the installer performed on your hardware, open
-an [issue](https://github.com/libertypo/Manjaro-Netinstall/issues).
+an [issue](https://github.com/libertypo/Manjaro-Netinstall/issues). Please
+describe issues in as much detail as possible to help us resolve them quickly.
