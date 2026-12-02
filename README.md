@@ -35,3 +35,8 @@ Download an installation image from the
 To report a bug or share how the installer performed on your hardware, open
 an [issue](https://github.com/libertypo/Manjaro-Netinstall/issues). Please
 describe issues in as much detail as possible to help us resolve them quickly.
+
+## License
+
+This project's own work is licensed under [GPL-3.0-only](LICENSE). Software
+included in the installation images is subject to its own licenses.
