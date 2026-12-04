@@ -18,6 +18,12 @@ across different setups is welcome.
 
 - **Smaller initial download:** Packages are fetched during installation.
 - **Kernel options:** Choose an installation image with Linux 6.18 or 7.3.
+- **Custom package selection:** Choose a desktop environment and optional
+  applications during installation.
+- **Minimal and full desktops:** In keeping with the official Manjaro
+  installation media, choose minimal or full Xfce, KDE Plasma or GNOME
+  during installation. Xfce (full) is selected by default; deselect all
+  desktop options for a base-only installation.
 
 ## Requirements and installation time
 
